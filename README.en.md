@@ -20,7 +20,10 @@ Free · for macOS 26 and later · notarized by Apple
 
 <br>
 
-<img src="assets/verlauf.png" width="820" alt="Dettami Flow main window showing the run history">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/verlauf-en-dunkel.png">
+  <img src="assets/verlauf-en-hell.png" width="820" alt="Dettami Flow main window: flows in folders, next to the run history with successes, an error and a warning">
+</picture>
 
 <sub>Screenshots show the German interface; Flow is also available in English.</sub>
 
@@ -85,11 +88,25 @@ New in 0.11. Move the front window to a half, a third, two thirds, a quarter, th
 - Press the same half again to cycle: ½, ⅔, ⅓.
 - Optionally with the same gap between windows and to the edge.
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fenster-en-dunkel.png">
+  <img src="assets/fenster-en-hell.png" width="680" alt="Settings › Windows: one shortcut per layout, such as ⌃⌥← for the left half">
+</picture>
+</div>
+
 ### Hyper Key
 
 New in 0.11. Caps Lock acts as Control, Option, Shift and Command together, optionally without Shift. A quick press on its own does nothing, toggles Caps Lock or sends Escape. Off by default, in Settings > Shortcuts.
 
 When you turn it off or quit Flow, Caps Lock is back to normal right away. Flow only changes its own entry: a mapping from System Settings (such as Caps Lock as Control) stays.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hyper-en-dunkel.png">
+  <img src="assets/hyper-en-hell.png" width="680" alt="Settings › Keyboard Shortcuts: Caps Lock as Hyper Key, with Shift, a quick press sends Escape">
+</picture>
+</div>
 
 ### Quit processes
 
@@ -150,6 +167,13 @@ With [Dettami for iPhone](https://apps.apple.com/app/id6812090257) you start flo
 
 - **Ask AI** step and an **AI assistant** for flows, with Claude, ChatGPT, Apple Intelligence or a local model via **Ollama**.
 - For Claude and ChatGPT, Flow uses your own key from Dettami (Improve Text); it is never shown. You confirm a notice before the first request. Only what the step names is sent, never secret variables.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ki-en-dunkel.png">
+  <img src="assets/ki-en-hell.png" width="560" alt="AI Assistant: a description becomes a flow with a shell script and a notification, ready to apply">
+</picture>
+</div>
 
 ### Look and feel
 

@@ -20,7 +20,10 @@ Gratis · für macOS 26 und neuer · von Apple notarisiert
 
 <br>
 
-<img src="assets/verlauf.png" width="820" alt="Hauptfenster von Dettami Flow mit dem Verlauf der Läufe">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/verlauf-de-dunkel.png">
+  <img src="assets/verlauf-de-hell.png" width="820" alt="Hauptfenster von Dettami Flow: Flows in Ordnern, daneben der Verlauf mit Erfolgen, einem Fehler und einer Warnung">
+</picture>
 
 </div>
 
@@ -83,11 +86,25 @@ Neu in 0.11. Das vordere Fenster auf eine Hälfte, ein Drittel, zwei Drittel, ei
 - Dieselbe Hälfte nochmals drücken schaltet durch: ½, ⅔, ⅓.
 - Auf Wunsch mit gleichem Abstand zwischen den Fenstern und zum Rand.
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fenster-de-dunkel.png">
+  <img src="assets/fenster-de-hell.png" width="680" alt="Einstellungen › Fenster: ein Kürzel pro Ausschnitt, etwa ⌃⌥← für die linke Hälfte">
+</picture>
+</div>
+
 ### Hyper-Taste
 
 Neu in 0.11. Caps Lock wirkt als Control, Option, Shift und Command zusammen, wahlweise ohne Shift. Ein kurzer Druck allein tut nichts, schaltet Caps Lock oder gibt Escape. Ab Werk aus, unter Einstellungen > Tastenkürzel.
 
 Beim Ausschalten und Beenden von Flow ist Caps Lock sofort wieder normal. Flow ändert nur seinen eigenen Eintrag: Eine Belegung aus den Systemeinstellungen (etwa Caps Lock als Control) bleibt erhalten.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hyper-de-dunkel.png">
+  <img src="assets/hyper-de-hell.png" width="680" alt="Einstellungen › Tastenkürzel: Caps Lock als Hyper-Taste, mit Shift, kurzer Druck gibt Escape">
+</picture>
+</div>
 
 ### Prozesse beenden
 
@@ -148,6 +165,13 @@ Mit [Dettami für das iPhone](https://apps.apple.com/app/id6812090257) startest 
 
 - Schritt **„KI fragen“** und **KI-Assistent** für Flows, mit Claude, ChatGPT, Apple Intelligence oder einem lokalen Modell über **Ollama**.
 - Für Claude und ChatGPT nutzt Flow Deinen eigenen Schlüssel aus Dettami (Text verbessern), er wird nie angezeigt. Vor dem ersten Senden bestätigst Du den Hinweis. Es geht nur hinaus, was der Schritt nennt, nie geheime Variablen.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ki-de-dunkel.png">
+  <img src="assets/ki-de-hell.png" width="560" alt="KI-Assistent: aus einer Beschreibung wird ein Flow mit Shell-Skript und Meldung, bereit zum Übernehmen">
+</picture>
+</div>
 
 ### Aussehen
 
