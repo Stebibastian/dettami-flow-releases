@@ -10,6 +10,8 @@
 
 Gratis · für macOS 26 und neuer · von Apple notarisiert
 
+**[Mehr auf der Website: dettami.ch/flow.html](https://dettami.ch/flow.html#de)**
+
 <a href="https://github.com/Stebibastian/dettami-flow-releases/releases/latest"><img src="https://img.shields.io/badge/Laden-Dettami%20Flow%20f%C3%BCr%20macOS-8B5CF6?style=for-the-badge&logo=apple&logoColor=white" alt="Dettami Flow laden" height="44"></a>
 
 <a href="https://github.com/Stebibastian/dettami-flow-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Stebibastian/dettami-flow-releases?label=Version&color=8B5CF6" alt="Neueste Version"></a>
@@ -42,6 +44,10 @@ Flow ist die Mac-App für Abläufe aus der Familie von [Dettami](https://apps.ap
 | 📁 **Dein Ordner** | Eine lesbare JSON-Datei pro Flow, in iCloud Drive, OneDrive, Nextcloud, Dropbox, auf dem NAS oder in Git |
 | 📡 **Kanäle** | Flows an Kolleginnen und Kollegen verteilen, auch an Macs ohne iCloud |
 | 📱 **Fernbedienung** | Flows vom iPhone starten, mit Dettami aus dem App Store |
+| 🪟 **Fenster anordnen** | Hälften, Drittel, Viertel, Mitte, maximiert, nächster Bildschirm, je mit eigenem Kürzel (neu in 0.11) |
+| ⌨️ **Hyper-Taste** | Caps Lock wirkt als ⌃⌥⇧⌘ zusammen (neu in 0.11) |
+| 🛑 **Prozesse beenden** | Alle eigenen Prozesse nach CPU oder Speicher, beenden immer mit Nachfrage (neu in 0.11) |
+| 🚀 **Aus dem Starter von Dettami** | Flows, Fensterausschnitte und „Prozesse beenden“ mit ⌥ Leertaste (neu in 0.11) |
 
 ## Funktionen
 
@@ -68,6 +74,30 @@ Ein Flow startet von Hand, aus der Menüleiste oder über einen oder mehrere Aus
 ### Schnell starten: Flows durchsuchen
 
 Mit **⌃⌥⌘M** oder über die Menüleiste öffnet sich das Fenster **„Flows durchsuchen“**: tippen, mit `#Ordner` eingrenzen, Schritte und Infos ansehen, mit ↩ in der App ausführen, die gerade vorne war. ⌘K zeigt weitere Aktionen (bearbeiten, im Finder zeigen, ausschalten, Schritt für Schritt).
+
+### Fenster anordnen
+
+Neu in 0.11. Das vordere Fenster auf eine Hälfte, ein Drittel, zwei Drittel, ein Viertel, in die Mitte, fast maximiert, maximiert oder auf den nächsten Bildschirm.
+
+- Jeder Ausschnitt hat ein eigenes Kürzel. Ab Werk ⌃⌥← und ⌃⌥→ für die Hälften und ⌃⌥↩ für maximiert, alle anderen setzt Du unter Einstellungen > Fenster.
+- Dieselbe Hälfte nochmals drücken schaltet durch: ½, ⅔, ⅓.
+- Auf Wunsch mit gleichem Abstand zwischen den Fenstern und zum Rand.
+
+### Hyper-Taste
+
+Neu in 0.11. Caps Lock wirkt als Control, Option, Shift und Command zusammen, wahlweise ohne Shift. Ein kurzer Druck allein tut nichts, schaltet Caps Lock oder gibt Escape. Ab Werk aus, unter Einstellungen > Tastenkürzel.
+
+Beim Ausschalten und Beenden von Flow ist Caps Lock sofort wieder normal. Flow ändert nur seinen eigenen Eintrag: Eine Belegung aus den Systemeinstellungen (etwa Caps Lock als Control) bleibt erhalten.
+
+### Prozesse beenden
+
+Neu in 0.11. Ein Fenster mit allen Deinen Prozessen, über die Menüleiste „Prozesse …“ oder ein eigenes Kürzel: sortiert nach CPU, Speicher oder Name, mit Suche. Apps werden zuerst normal beendet und dürfen nach dem Sichern fragen, sofort beenden nur auf Wunsch, immer mit Nachfrage. Programme des Systems stehen nicht in der Liste.
+
+### Aus dem Starter von Dettami
+
+Neu in 0.11. Im Starter von Dettami (⌥ Leertaste, ab Dettami für Mac 166) erscheinen Deine Flows, die Fensterausschnitte und „Prozesse beenden“. Ausgeführt wird in Flow, und Flow führt nur bekannte Befehle und Flows aus.
+
+Fenster und Hyper-Taste brauchen die Erlaubnis Bedienungshilfen, Flow fragt einmal danach.
 
 ### Verlauf
 
@@ -148,7 +178,7 @@ Einstellungen im Stil von Dettami, mit Suche, Sprache der Oberfläche (Deutsch o
 
 | Erlaubnis | Wofür |
 |---|---|
-| **Bedienungshilfen** | Klicks und Tasten abspielen |
+| **Bedienungshilfen** | Klicks und Tasten abspielen, Fenster anordnen, Hyper-Taste |
 | **Eingabeüberwachung** | Klicks und Tasten aufnehmen, Tastenkürzel |
 | **Bildschirmaufnahme** | Bild- und Text-Schritte (Text oder Bild auf dem Bildschirm finden) |
 
@@ -233,7 +263,7 @@ Dettami Flow ist nicht quelloffen. Dieses Repository enthält nur die Releases (
 
 ## Support
 
-Fragen, Fehler oder Wünsche: **[Support von Dettami](https://kardos.cloud/apps/dettami/support.html)**.
+Fragen, Fehler oder Wünsche: **[Support von Dettami](https://dettami.ch/support.html)**. Alles zu Flow auf einer Seite: **[dettami.ch/flow.html](https://dettami.ch/flow.html#de)**.
 
 ## Was ist neu
 

@@ -10,6 +10,8 @@
 
 Free · for macOS 26 and later · notarized by Apple
 
+**[More on the website: dettami.ch/flow.html](https://dettami.ch/flow.html#en)**
+
 <a href="https://github.com/Stebibastian/dettami-flow-releases/releases/latest"><img src="https://img.shields.io/badge/Download-Dettami%20Flow%20for%20macOS-8B5CF6?style=for-the-badge&logo=apple&logoColor=white" alt="Download Dettami Flow" height="44"></a>
 
 <a href="https://github.com/Stebibastian/dettami-flow-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Stebibastian/dettami-flow-releases?label=Version&color=8B5CF6" alt="Latest version"></a>
@@ -44,6 +46,10 @@ Flow is the automation app of the [Dettami](https://apps.apple.com/app/id6812090
 | 📁 **Your folder** | One readable JSON file per flow, in iCloud Drive, OneDrive, Nextcloud, Dropbox, on a NAS or in Git |
 | 📡 **Channels** | Share flows with colleagues, including Macs without iCloud |
 | 📱 **Remote** | Start flows from your iPhone with Dettami from the App Store |
+| 🪟 **Arrange windows** | Halves, thirds, quarters, center, maximized, next display, each with its own shortcut (new in 0.11) |
+| ⌨️ **Hyper Key** | Caps Lock acts as ⌃⌥⇧⌘ together (new in 0.11) |
+| 🛑 **Quit processes** | All your processes by CPU or memory, quitting always asks first (new in 0.11) |
+| 🚀 **From the Dettami launcher** | Flows, window layouts and “Quit processes” with ⌥ Space (new in 0.11) |
 
 ## Features
 
@@ -70,6 +76,30 @@ A flow starts by hand, from the menu bar or through one or more triggers:
 ### Start quickly: Search Flows
 
 **⌃⌥⌘M** or the menu bar opens the **Search Flows** window: type, narrow down with `#folder`, see steps and details, press ↩ to run in the app you were using. ⌘K shows more actions (edit, show in Finder, turn off, step by step).
+
+### Arrange windows
+
+New in 0.11. Move the front window to a half, a third, two thirds, a quarter, the center, almost maximized, maximized or to the next display.
+
+- Every layout has its own shortcut. By default ⌃⌥← and ⌃⌥→ for the halves and ⌃⌥↩ to maximize; set all others in Settings > Windows.
+- Press the same half again to cycle: ½, ⅔, ⅓.
+- Optionally with the same gap between windows and to the edge.
+
+### Hyper Key
+
+New in 0.11. Caps Lock acts as Control, Option, Shift and Command together, optionally without Shift. A quick press on its own does nothing, toggles Caps Lock or sends Escape. Off by default, in Settings > Shortcuts.
+
+When you turn it off or quit Flow, Caps Lock is back to normal right away. Flow only changes its own entry: a mapping from System Settings (such as Caps Lock as Control) stays.
+
+### Quit processes
+
+New in 0.11. A window with all your processes, from the menu bar “Processes …” or a shortcut of your own: sorted by CPU, memory or name, with search. Apps are asked to quit first and may ask to save; force quit only on request, always with confirmation. System programs are not listed.
+
+### From the Dettami launcher
+
+New in 0.11. In the Dettami launcher (⌥ Space, from Dettami for Mac 166) your flows, the window layouts and “Quit processes” show up. They run in Flow, and Flow only runs known commands and flows.
+
+Windows and the Hyper Key need the Accessibility permission; Flow asks for it once.
 
 ### History
 
@@ -150,7 +180,7 @@ Settings in the style of Dettami, with search, interface language (German or Eng
 
 | Permission | What for |
 |---|---|
-| **Accessibility** | Play back clicks and keys |
+| **Accessibility** | Play back clicks and keys, arrange windows, Hyper Key |
 | **Input Monitoring** | Record clicks and keys, keyboard shortcuts |
 | **Screen Recording** | Image and text steps (finding text or an image on screen) |
 
@@ -235,7 +265,7 @@ Dettami Flow is not open source. This repository only holds the releases (DMG an
 
 ## Support
 
-Questions, bugs or wishes: **[Dettami Support](https://kardos.cloud/apps/dettami/support.html)**.
+Questions, bugs or wishes: **[Dettami Support](https://dettami.ch/support.html)**. Everything about Flow on one page: **[dettami.ch/flow.html](https://dettami.ch/flow.html#en)**.
 
 ## What’s new
 
