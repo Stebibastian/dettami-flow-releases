@@ -12,7 +12,7 @@ Gratis · für macOS 26 und neuer · von Apple notarisiert
 
 **[Mehr auf der Website: dettami.ch/flow.html](https://dettami.ch/flow.html#de)**
 
-<a href="https://github.com/Stebibastian/dettami-flow-releases/releases/latest"><img src="https://img.shields.io/badge/Laden-Dettami%20Flow%20f%C3%BCr%20macOS-8B5CF6?style=for-the-badge&logo=apple&logoColor=white" alt="Dettami Flow laden" height="44"></a>
+<a href="https://github.com/Stebibastian/dettami-flow-releases/releases/latest/download/DettamiFlow.dmg"><img src="https://img.shields.io/badge/Laden-Dettami%20Flow%20%28DMG%2C%20macOS%2026%29-8B5CF6?style=for-the-badge&logo=apple&logoColor=white" alt="Dettami Flow laden (DMG, macOS 26)" height="44"></a>
 
 <a href="https://github.com/Stebibastian/dettami-flow-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Stebibastian/dettami-flow-releases?label=Version&color=8B5CF6" alt="Neueste Version"></a>
 <img src="https://img.shields.io/badge/macOS-26%2B-555" alt="macOS 26 oder neuer">
@@ -166,7 +166,7 @@ Einstellungen im Stil von Dettami, mit Suche, Sprache der Oberfläche (Deutsch o
 
 ## Installation
 
-1. **[Neueste Version laden](https://github.com/Stebibastian/dettami-flow-releases/releases/latest)**: unter „Assets“ die Datei `DettamiFlow-<Version>.dmg`.
+1. **[Dettami Flow laden (DMG)](https://github.com/Stebibastian/dettami-flow-releases/releases/latest/download/DettamiFlow.dmg)**: Der Download von `DettamiFlow.dmg` startet direkt, immer die neueste Version. Ältere Versionen unter [Releases](https://github.com/Stebibastian/dettami-flow-releases/releases).
 2. Die DMG öffnen und **Dettami Flow auf „Applications“ ziehen**.
 
    <img src="assets/installer.png" width="520" alt="Installer-Fenster: Dettami Flow auf Applications ziehen">
